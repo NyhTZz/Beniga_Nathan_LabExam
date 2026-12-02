@@ -1,0 +1,123 @@
+/* Styles taken from the Figma wireframe "01 · Welcome & login". */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background: #1e1e1e;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  color: #2a2a2a;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  border-radius: 22px;
+  padding: 56px 28px 28px;
+}
+
+.eyebrow  { margin: 0 0 40px; font-size: 1.5rem; font-weight: 500; }
+.title    { margin: 0 0 22px; font-size: 2.1rem; font-weight: 700; line-height: 1.1; }
+.subtitle { margin: 0 0 48px; font-size: 1.15rem; }
+.meta     { margin: -28px 0 0; font-size: .95rem; color: #666; }
+
+label {
+  display: block;
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  display: block;
+  width: 100%;
+  height: 56px;
+  margin-bottom: 26px;
+  padding: 0 16px;
+  border: 1.5px solid #777;
+  border-radius: 10px;
+  background: #fff;
+  font: inherit;
+  font-size: .95rem;
+  color: #2a2a2a;
+}
+input::placeholder { color: #777; }
+input:focus { outline: 2px solid #2a2a2a; outline-offset: 1px; }
+input.invalid { border-color: #b00020; }
+
+/* Messages */
+.field-error { margin: -18px 0 22px; font-size: .85rem; color: #b00020; }
+.alert {
+  margin: -20px 0 28px;
+  padding: 12px 16px;
+  border: 1.5px solid #777;
+  border-radius: 10px;
+  background: #f4f4f4;
+  font-size: .95rem;
+}
+.alert.error   { border-color: #b00020; color: #b00020; }
+.alert.success { border-color: #2e7d32; color: #2e7d32; }
+
+/* "Sign in" button: light grey, left aligned */
+.btn-signin {
+  display: block;
+  width: 100%;
+  height: 54px;
+  margin-top: 8px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 10px;
+  background: #f4f4f4;
+  text-align: left;
+  font: inherit;
+  font-size: 1.05rem;
+  color: #2a2a2a;
+  cursor: pointer;
+}
+.btn-signin:hover { background: #ebebeb; }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 32px;
+  font-size: 1rem;
+}
+.links a { color: #2a2a2a; text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+
+/* Big rounded LOGIN pill */
+.pill {
+  display: block;
+  width: 260px;
+  max-width: 80%;
+  height: 70px;
+  margin: 64px auto 0;
+  border: 0;
+  border-radius: 999px;
+  background: #d9d9d9;
+  text-align: center;
+  line-height: 70px;
+  text-decoration: none;
+  font: inherit;
+  font-size: 1rem;
+  letter-spacing: .02em;
+  color: #2a2a2a;
+  cursor: pointer;
+}
+.pill:hover { background: #cecece; }
+
+.footer-note { margin: 48px 0 0; font-size: .85rem; }
+
+@media (max-width: 480px) {
+  .card { padding: 40px 20px 24px; border-radius: 18px; }
+  .title { font-size: 1.75rem; }
+}
